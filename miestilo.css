@@ -1,0 +1,89 @@
+body {
+    background-color: beige;
+}
+
+.righteous-regular {
+    font-family: "Righteous", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.logo {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#fondo_logo {
+    background-color: #B2B0E8;
+}
+
+.color_logo {
+    color: #FAF9EE;
+}
+
+.color_logo2 {
+    color: #B2B0E8;
+}
+
+.titulo {
+    font-size: 80px;
+}
+
+#fondo_seccion1 {
+    background-color: #FAF9EE;
+}
+
+.padding_seccion1 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.padding_seccion2 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.color_p {
+    color: #A2AADB;
+}
+
+.estilo_parrafo {
+    text-align: justify;
+}
+
+.foto {
+    border-radius: 50%;
+}
+
+.color_cards {
+    background-color: #B2B0E8;
+}
+
+.color_textoboton {
+    color: #483AA0;
+}
+
+.caja {
+    width: 500px;
+    height: 70px;
+    border-radius: 10px;
+    background-color: #B2B0E8;
+}
+
+.padding_caja {
+    padding-left: 10px;
+    padding-top: 18px;
+}
+
+#fondo_footer{
+    background-color: #B2B0E8;
+}
+
+.color_icono{
+    color: #FAF9EE;
+}
+
+.padding_footer{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
